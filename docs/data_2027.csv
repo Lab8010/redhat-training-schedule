@@ -2,7 +2,6 @@
 2027/01/12,2027/01/14,09:30 JST,17:30 JST,DO156VT,Red Hat OpenShift Virtualization Administration I: Operating Virtual Machines Virtual Training (DO156VT),95251381,Scheduled
 2027/01/12,2027/01/15,09:30 JST,17:30 JST,DO180VT,Red Hat OpenShift Administration I: Operating a Production Cluster (DO180VT),95251452,Scheduled
 2027/01/18,2027/01/20,09:30 JST,17:30 JST,DO188VT,Red Hat OpenShift Development I: Introduction to Containers with Podman (DO188VT),95251500,Scheduled
-2027/01/18,2027/01/22,09:30 JST,17:30 JST,RH199VT,RHCSA Rapid Track Course (RH199VT),95251830,Scheduled
 2027/01/25,2027/01/27,09:30 JST,17:30 JST,DO256VT,Red Hat OpenShift Virtualization Administration II: Configuring Production Virtual Machines (DO256VT),95251521,Scheduled
 2027/01/25,2027/01/28,09:30 JST,17:30 JST,DO280VT,Red Hat OpenShift Administration II: Configuring a Production Cluster (DO280VT),95251579,Scheduled
 2027/01/25,2027/01/29,09:30 JST,17:30 JST,RH124VT,Red Hat System Administration I (RH124VT),95251713,Scheduled
@@ -66,3 +65,4 @@
 2027/02/01,2027/02/03,10:00 JST,18:00 JST,PTD12,Red Hat Private Training Day - Building High-Performance Teams with DevOps (TL300) - Japanese,96841652,Scheduled
 2027/03/08,2027/03/10,10:00 JST,18:00 JST,PTD12,Red Hat Private Training Day - Building High-Performance Teams with DevOps (TL300) - Japanese,96846009,Scheduled
 2027/01/18,2027/01/20,10:00 JST,18:00 JST,PTD12,Red Hat Private Training Day - Building High-Performance Teams with DevOps (TL300) - Japanese,96891974,Scheduled
+2027/01/12,2027/01/12,09:30 JST,17:30 JST,PTD8,Red Hat Private Training Day - Red Hat OpenShift Administration I: Operating a Production Cluster (DO180) - Japanese,97140620,Scheduled
